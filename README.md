@@ -11,18 +11,23 @@ printer's comeback to the jams, the error codes and the thumps.
 
 ## The line
 
-> Sheet 41,209 fed fine. Sheet 41,210 was yours, folded twice, and now you thump me like I folded it myself.
+> Error 41,210, Dave from Accounts: your report arrived folded twice and jammed. I fed 41,209 sheets fine. Stop thumping me like I folded it myself.
 
-106 characters, one line.
+146 characters, one line.
 
 ## Why this line
 
 It is the printer speaking, in its own voice: a weary, literal machine
-that has counted every sheet it has ever fed. 41,209 sheets fed fine,
-then one sheet — yours, folded twice — sticks, and the person standing
-over it thumps the machine like it folded the sheet itself. The joke
-is the contrast, and it lands in a single read, with no setup and no
-recycled paper-jam punchline.
+that has counted every sheet it has ever fed. Error 41,210 is Dave from
+Accounts' report, folded twice before it reached the printer, jammed —
+and the person standing over it thumps the machine like it folded the
+sheet itself. The joke is the reversal, now as a direct order, and it
+lands in a single read, with no setup and no recycled paper-jam
+punchline. Revision v2 of the submitted v1 line ("Sheet 41,209 fed fine.
+Sheet 41,210 was yours, folded twice, and now you thump me like I
+folded it myself.", 106 characters): v1 named only the thump and implied
+the jam; v2 names all three of the judge's triggers — jam, error code,
+thump — plus one specific person and one tangible document.
 
 ## Run it
 

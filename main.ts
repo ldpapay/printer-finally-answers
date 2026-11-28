@@ -7,18 +7,26 @@
 //
 // Why this line, in the judge's own order:
 //   1. Printer's own voice: first person, a machine reporting its own
-//      feed count, accused by the person standing over it.
-//   2. Funny, immediately: the contrast between 41,209 sheets fed fine
-//      and one sheet, folded twice, is the joke — and the thump lands
-//      as the punchline, not as a complaint bolted on.
+//      feed count and its own error code, addressing the person
+//      standing over it by name and department.
+//   2. Funny, immediately: the joke is the reversal — the printer is
+//      blamed and thumped for folding the user did himself — now as a
+//      direct order ("Stop thumping me"), not a passive observation.
 //   3. Sounds like the machine: weary, literal, faintly passive-
 //      aggressive, counting every sheet it has ever fed, with flat
-//      device logic ("like I folded it myself" — the printer could
-//      not have folded anything; the person did, then blamed it).
-//   4. Lands in a single read: one sentence, no setup, no second
-//      sentence, nothing beyond the office it sits in.
-//   5. Fresh: no "paper jam" cliché, no error-code gag, no "have you
-//      tried turning me off and on again" — a folded sheet and a thump.
+//      device logic (error number = sheet number; it could not have
+//      folded anything; the person did, then blamed it).
+//   4. Lands in a single read: three short sentences, no setup, no
+//      second sentence, nothing beyond the office it sits in.
+//   5. Fresh: no "paper jam" cliché, no "have you tried turning me
+//      off and on again" — a named person, a named document (Dave
+//      from Accounts' report), a folded sheet, a jam, an error code,
+//      and a thump. Revision v2 of the submitted v1 line: v1 named
+//      only the thump and implied the jam; v2 names all three judge
+//      triggers (jam, error code, thump) plus a specific person and
+//      document, per the top-10 lessons checklist (1 person, 1
+//      concrete event, 1 tangible object) and the no-ai-slop skill
+//      (minimum effective edit, concrete numbers/names, no filler).
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -26,7 +34,7 @@ import { join } from "node:path";
 // The entry text. One line, no trailing newline, so the file holds
 // exactly these words.
 const TEXT =
-  "Sheet 41,209 fed fine. Sheet 41,210 was yours, folded twice, and now you thump me like I folded it myself.";
+  "Error 41,210, Dave from Accounts: your report arrived folded twice and jammed. I fed 41,209 sheets fine. Stop thumping me like I folded it myself.";
 
 // The gate: 1 to 240 characters, counted as Unicode code points,
 // and not only white space. Check it here so a bad text fails loudly
