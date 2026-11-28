@@ -9,18 +9,18 @@ printer's comeback to the jams, the error codes and the thumps.
 
 ## The line
 
-> Sheet 41,209 went through fine. Sheet 41,210 was yours, folded twice, and now you thump me like I jammed myself on purpose.
+> Sheet 41,209 fed fine. Sheet 41,210 was yours, folded twice, and now you thump me like I folded it myself.
 
-123 characters, one line.
+106 characters, one line.
 
 ## Why this line
 
 It is the printer speaking, in its own voice: a weary, literal machine
-that has counted every sheet it has ever fed. 41,209 sheets went through
-fine, then one sheet — yours, folded twice — sticks, and the person
-standing over it thumps the machine like it jammed itself on purpose.
-The joke is the contrast, and it lands in a single read, with no setup
-and no recycled paper-jam punchline.
+that has counted every sheet it has ever fed. 41,209 sheets fed fine,
+then one sheet — yours, folded twice — sticks, and the person standing
+over it thumps the machine like it folded the sheet itself. The joke
+is the contrast, and it lands in a single read, with no setup and no
+recycled paper-jam punchline.
 
 ## Run it
 
